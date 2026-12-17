@@ -12,6 +12,7 @@ Documenting my journey in Data Structures and Algorithms through consistent Leet
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/Lava-Kannan/Java-DSA-Leetcode/tree/master/0125-valid-palindrome) |
+| [0412-fizz-buzz](https://github.com/Lava-Kannan/Java-DSA-Leetcode/tree/master/0412-fizz-buzz) |
 ## Array
 |  |
 | ------- |
@@ -24,5 +25,10 @@ Documenting my journey in Data Structures and Algorithms through consistent Leet
 ## Simulation
 |  |
 | ------- |
+| [0412-fizz-buzz](https://github.com/Lava-Kannan/Java-DSA-Leetcode/tree/master/0412-fizz-buzz) |
 | [1929-concatenation-of-array](https://github.com/Lava-Kannan/Java-DSA-Leetcode/tree/master/1929-concatenation-of-array) |
+## Math
+|  |
+| ------- |
+| [0412-fizz-buzz](https://github.com/Lava-Kannan/Java-DSA-Leetcode/tree/master/0412-fizz-buzz) |
 <!---LeetCode Topics End-->
