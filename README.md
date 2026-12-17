@@ -13,6 +13,7 @@ Documenting my journey in Data Structures and Algorithms through consistent Leet
 | ------- |
 | [0125-valid-palindrome](https://github.com/Lava-Kannan/Java-DSA-Leetcode/tree/master/0125-valid-palindrome) |
 | [0412-fizz-buzz](https://github.com/Lava-Kannan/Java-DSA-Leetcode/tree/master/0412-fizz-buzz) |
+| [0709-to-lower-case](https://github.com/Lava-Kannan/Java-DSA-Leetcode/tree/master/0709-to-lower-case) |
 ## Array
 |  |
 | ------- |
