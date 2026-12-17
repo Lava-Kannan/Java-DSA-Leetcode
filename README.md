@@ -16,6 +16,7 @@ Documenting my journey in Data Structures and Algorithms through consistent Leet
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/Lava-Kannan/Java-DSA-Leetcode/tree/master/0014-longest-common-prefix) |
 | [0058-length-of-last-word](https://github.com/Lava-Kannan/Java-DSA-Leetcode/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/Lava-Kannan/Java-DSA-Leetcode/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/Lava-Kannan/Java-DSA-Leetcode/tree/master/0344-reverse-string) |
@@ -24,6 +25,7 @@ Documenting my journey in Data Structures and Algorithms through consistent Leet
 ## Array
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/Lava-Kannan/Java-DSA-Leetcode/tree/master/0014-longest-common-prefix) |
 | [0031-next-permutation](https://github.com/Lava-Kannan/Java-DSA-Leetcode/tree/master/0031-next-permutation) |
 | [0088-merge-sorted-array](https://github.com/Lava-Kannan/Java-DSA-Leetcode/tree/master/0088-merge-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Lava-Kannan/Java-DSA-Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -60,4 +62,8 @@ Documenting my journey in Data Structures and Algorithms through consistent Leet
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Lava-Kannan/Java-DSA-Leetcode/tree/master/0088-merge-sorted-array) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Lava-Kannan/Java-DSA-Leetcode/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/Lava-Kannan/Java-DSA-Leetcode/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
