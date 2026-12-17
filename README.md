@@ -12,6 +12,7 @@ Documenting my journey in Data Structures and Algorithms through consistent Leet
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Lava-Kannan/Java-DSA-Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/Lava-Kannan/Java-DSA-Leetcode/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/Lava-Kannan/Java-DSA-Leetcode/tree/master/0344-reverse-string) |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Lava-Kannan/Java-DSA-Leetcode/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## String
 |  |
 | ------- |
@@ -29,10 +30,12 @@ Documenting my journey in Data Structures and Algorithms through consistent Leet
 | [1470-shuffle-the-array](https://github.com/Lava-Kannan/Java-DSA-Leetcode/tree/master/1470-shuffle-the-array) |
 | [1512-number-of-good-pairs](https://github.com/Lava-Kannan/Java-DSA-Leetcode/tree/master/1512-number-of-good-pairs) |
 | [1929-concatenation-of-array](https://github.com/Lava-Kannan/Java-DSA-Leetcode/tree/master/1929-concatenation-of-array) |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Lava-Kannan/Java-DSA-Leetcode/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Binary Search
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Lava-Kannan/Java-DSA-Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Lava-Kannan/Java-DSA-Leetcode/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Simulation
 |  |
 | ------- |
@@ -55,4 +58,5 @@ Documenting my journey in Data Structures and Algorithms through consistent Leet
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Lava-Kannan/Java-DSA-Leetcode/tree/master/0088-merge-sorted-array) |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Lava-Kannan/Java-DSA-Leetcode/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 <!---LeetCode Topics End-->
