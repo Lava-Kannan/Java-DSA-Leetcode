@@ -16,8 +16,13 @@ Documenting my journey in Data Structures and Algorithms through consistent Leet
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Lava-Kannan/Java-DSA-Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [1929-concatenation-of-array](https://github.com/Lava-Kannan/Java-DSA-Leetcode/tree/master/1929-concatenation-of-array) |
 ## Binary Search
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Lava-Kannan/Java-DSA-Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+## Simulation
+|  |
+| ------- |
+| [1929-concatenation-of-array](https://github.com/Lava-Kannan/Java-DSA-Leetcode/tree/master/1929-concatenation-of-array) |
 <!---LeetCode Topics End-->
