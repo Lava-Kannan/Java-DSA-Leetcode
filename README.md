@@ -16,6 +16,7 @@ Documenting my journey in Data Structures and Algorithms through consistent Leet
 ## String
 |  |
 | ------- |
+| [0058-length-of-last-word](https://github.com/Lava-Kannan/Java-DSA-Leetcode/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/Lava-Kannan/Java-DSA-Leetcode/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/Lava-Kannan/Java-DSA-Leetcode/tree/master/0344-reverse-string) |
 | [0412-fizz-buzz](https://github.com/Lava-Kannan/Java-DSA-Leetcode/tree/master/0412-fizz-buzz) |
