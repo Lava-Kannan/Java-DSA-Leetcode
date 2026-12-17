@@ -6,6 +6,7 @@ Documenting my journey in Data Structures and Algorithms through consistent Leet
 ## Two Pointers
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/Lava-Kannan/Java-DSA-Leetcode/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/Lava-Kannan/Java-DSA-Leetcode/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Lava-Kannan/Java-DSA-Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 ## String
@@ -17,6 +18,7 @@ Documenting my journey in Data Structures and Algorithms through consistent Leet
 ## Array
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/Lava-Kannan/Java-DSA-Leetcode/tree/master/0088-merge-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Lava-Kannan/Java-DSA-Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [1470-shuffle-the-array](https://github.com/Lava-Kannan/Java-DSA-Leetcode/tree/master/1470-shuffle-the-array) |
 | [1512-number-of-good-pairs](https://github.com/Lava-Kannan/Java-DSA-Leetcode/tree/master/1512-number-of-good-pairs) |
@@ -43,4 +45,8 @@ Documenting my journey in Data Structures and Algorithms through consistent Leet
 |  |
 | ------- |
 | [1512-number-of-good-pairs](https://github.com/Lava-Kannan/Java-DSA-Leetcode/tree/master/1512-number-of-good-pairs) |
+## Sorting
+|  |
+| ------- |
+| [0088-merge-sorted-array](https://github.com/Lava-Kannan/Java-DSA-Leetcode/tree/master/0088-merge-sorted-array) |
 <!---LeetCode Topics End-->
