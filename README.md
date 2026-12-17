@@ -22,6 +22,7 @@ Documenting my journey in Data Structures and Algorithms through consistent Leet
 | [0344-reverse-string](https://github.com/Lava-Kannan/Java-DSA-Leetcode/tree/master/0344-reverse-string) |
 | [0412-fizz-buzz](https://github.com/Lava-Kannan/Java-DSA-Leetcode/tree/master/0412-fizz-buzz) |
 | [0709-to-lower-case](https://github.com/Lava-Kannan/Java-DSA-Leetcode/tree/master/0709-to-lower-case) |
+| [1108-defanging-an-ip-address](https://github.com/Lava-Kannan/Java-DSA-Leetcode/tree/master/1108-defanging-an-ip-address) |
 ## Array
 |  |
 | ------- |
