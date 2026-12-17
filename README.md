@@ -18,6 +18,7 @@ Documenting my journey in Data Structures and Algorithms through consistent Leet
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Lava-Kannan/Java-DSA-Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [1512-number-of-good-pairs](https://github.com/Lava-Kannan/Java-DSA-Leetcode/tree/master/1512-number-of-good-pairs) |
 | [1929-concatenation-of-array](https://github.com/Lava-Kannan/Java-DSA-Leetcode/tree/master/1929-concatenation-of-array) |
 ## Binary Search
 |  |
@@ -32,4 +33,13 @@ Documenting my journey in Data Structures and Algorithms through consistent Leet
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/Lava-Kannan/Java-DSA-Leetcode/tree/master/0412-fizz-buzz) |
+| [1512-number-of-good-pairs](https://github.com/Lava-Kannan/Java-DSA-Leetcode/tree/master/1512-number-of-good-pairs) |
+## Hash Table
+|  |
+| ------- |
+| [1512-number-of-good-pairs](https://github.com/Lava-Kannan/Java-DSA-Leetcode/tree/master/1512-number-of-good-pairs) |
+## Counting
+|  |
+| ------- |
+| [1512-number-of-good-pairs](https://github.com/Lava-Kannan/Java-DSA-Leetcode/tree/master/1512-number-of-good-pairs) |
 <!---LeetCode Topics End-->
